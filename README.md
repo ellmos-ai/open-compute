@@ -1107,7 +1107,7 @@ For reporting instructions, draft advisories, and the full threat model, see [SE
 
 ## Bundles and partners
 
-Generated discovery projection for `module:open-compute` from `catalog:v4-bundles` (`9ab64b71e0c9ac29442f688cdc32ee05b08e2576544841014b23074d8c27f870`).
+Generated discovery projection for `module:open-compute` from `catalog:v4-bundles` (`59a12cc5bf7e5b39662364af121e6fc614b3a3eafb7e25f73c0e791fc4838a22`).
 Target repository visibility: `public`. Bundle manifests remain the membership authority; this section does not install or activate components.
 Discovery approval: `public` module-registry record, explicit default-deny bundle allowlist.
 
