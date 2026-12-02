@@ -6,6 +6,11 @@
   "kind": "tool",
   "status": "development",
   "visibility": "public",
+  "languages": ["de", "en", "es", "fr"],
+  "docs": {
+    "readme": "README.md",
+    "doc_de": "README_de.md"
+  },
   "provides": [
     "tool.computer-use",
     "runtime.perception-action",
